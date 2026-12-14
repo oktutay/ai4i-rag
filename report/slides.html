@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><title>AI4I.RAG: slide báo cáo</title>
+<style>
+@font-face{font-family:BVP;src:url(../app/static/fonts/BeVietnamPro-Regular.ttf)}
+@font-face{font-family:BVP;font-weight:600;src:url(../app/static/fonts/BeVietnamPro-SemiBold.ttf)}
+@font-face{font-family:BVP;font-weight:800;src:url(../app/static/fonts/BeVietnamPro-ExtraBold.ttf)}
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:BVP,sans-serif;color:#1c3a30}
+section{width:1280px;height:720px;padding:52px 72px;background:#f8f8f2;position:relative;overflow:hidden;break-after:page}
+.k{font-size:15px;font-weight:600;letter-spacing:.14em;color:#6b7a72;text-transform:uppercase}
+h2{font-size:34px;font-weight:800;margin:6px 0 26px;line-height:1.25}
+p,li,td,th{font-size:20px;line-height:1.55} ul{padding-left:24px} li{margin-bottom:10px}
+table{border-collapse:collapse;width:100%;background:#fff} th,td{border:1px solid #dcded4;padding:9px 14px;text-align:left}
+th{background:#1c3a30;color:#fff;font-weight:600;font-size:18px} .hl td{background:#eef6bf;font-weight:600}
+.card{background:#fff;border-radius:16px;padding:22px 24px;border:1px solid #e4e6dc}
+.card h3{font-size:21px;margin-bottom:8px} .card p,.card li{font-size:18px;line-height:1.5}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px} .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.flow{display:flex;align-items:stretch;gap:10px;margin-bottom:18px}
+.box{flex:1;background:#fff;border:2px solid #1c3a30;border-radius:14px;padding:14px;font-size:17px;line-height:1.4;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.box b{font-size:18px} .arrow{align-self:center;font-size:26px;color:#8a9a1c;font-weight:800}
+.note{font-size:16px;color:#6b7a72;margin-top:16px;line-height:1.5}
+.n{position:absolute;right:40px;bottom:24px;font-size:14px;color:#8b958f}
+.big{font-size:52px;font-weight:800;line-height:1.1}
+.cover{background:#1c3a30;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.cover h1{font-size:52px;font-weight:800;line-height:1.25;margin:18px 0 26px;max-width:1000px} .cover em{color:#d0e020;font-style:normal}
+.cover p{font-size:22px;color:#c9d5cf} code{font-family:monospace;background:#eceee4;padding:2px 7px;border-radius:6px}
+</style>
+
+<section class="cover">
+<div class="k" style="color:#d0e020">AI4Industry Challenge 2026</div>
+<h1>AI4I<em>.</em>RAG<br>Trợ lý trắc nghiệm offline cho giáo trình Mạng truyền thông công nghiệp</h1>
+<p>Báo cáo kỹ thuật · 3 mô hình, tổng 5,795 tỷ tham số · chạy trong một container, không cần mạng</p>
+<p style="margin-top:14px">github.com/oktutay/ai4i-rag</p>
+</section>
+
+<section>
+<div class="k">Bài toán</div><h2>Trả lời đúng câu trắc nghiệm trong 90 giây, hoàn toàn offline</h2>
+<table><tr><th>Yêu cầu</th><th>Cách đáp ứng</th></tr>
+<tr><td>Tổng tham số không quá 7 tỷ</td><td>5,795 tỷ, gồm cả embedding và reranker</td></tr>
+<tr><td>Chạy offline</td><td>Mô hình và kho đoạn nằm sẵn trong image; đã thử với <code>--network none</code></td></tr>
+<tr><td>Triển khai bằng Docker Compose, port 9007</td><td><code>docker compose up -d</code>, một dịch vụ FastAPI kèm trang web</td></tr>
+<tr><td>Tối đa 90 giây mỗi câu</td><td>Câu dạng chữ trung bình 5–7 giây, lâu nhất 57 giây (RTX 3060 12 GB)</td></tr>
+<tr><td>Đề có nhiều dạng</td><td>Một đáp án, nhiều đáp án, đúng/sai, tính toán</td></tr></table>
+<div class="n">2</div></section>
+
+<section>
+<div class="k">Kiến trúc</div><h2>Từ trang sách quét đến đáp án có dẫn nguồn</h2>
+<p style="margin-bottom:10px"><b>Chuẩn bị một lần</b></p>
+<div class="flow"><div class="box"><b>PDF bản quét</b></div><div class="arrow">→</div>
+<div class="box"><b>OCR</b>Qwen3.5-4B, giữ công thức và bảng</div><div class="arrow">→</div>
+<div class="box"><b>639 đoạn</b>khoảng 220 từ, kèm trang và mục</div><div class="arrow">→</div>
+<div class="box"><b>Chỉ mục</b>BM25 và vector</div></div>
+<p style="margin:26px 0 10px"><b>Khi trả lời</b></p>
+<div class="flow"><div class="box"><b>Câu hỏi</b>dán chữ hoặc ảnh chụp</div><div class="arrow">→</div>
+<div class="box"><b>Nhận dạng</b>loại câu; giải công thức nếu được</div><div class="arrow">→</div>
+<div class="box"><b>Truy xuất lai</b>BM25 + vector, hợp nhất thứ hạng</div><div class="arrow">→</div>
+<div class="box"><b>Rerank</b>30 ứng viên, giữ tối đa 7</div><div class="arrow">→</div>
+<div class="box"><b>Qwen3.5-4B</b>chấm đáp án</div></div>
+<p class="note">Đầu ra: đáp án, điểm tin cậy của từng phương án, đoạn giáo trình làm căn cứ và ảnh trang sách để đối chiếu.</p>
+<div class="n">3</div></section>
+
+<section>
+<div class="k">Mô hình</div><h2>5,795 tỷ tham số, đều giấy phép Apache 2.0</h2>
+<table><tr><th>Vai trò</th><th>Mô hình</th><th>Tham số (tỷ)</th></tr>
+<tr><td>Trả lời, OCR, đọc ảnh chụp</td><td>Qwen/Qwen3.5-4B</td><td>4,660</td></tr>
+<tr><td>Embedding</td><td>AITeamVN/Vietnamese_Embedding_v2</td><td>0,568</td></tr>
+<tr><td>Reranker</td><td>AITeamVN/Vietnamese_Reranker</td><td>0,568</td></tr>
+<tr class="hl"><td>Tổng</td><td></td><td>5,795 / 7</td></tr></table>
+<p class="note">OCR giáo trình khi chuẩn bị dữ liệu cũng dùng Qwen3.5-4B, không có mô hình thứ tư.<br>Trên card 12 GB đặt embedding chạy CPU; card lớn hơn không cần cấu hình thêm.</p>
+<div class="n">4</div></section>
+
+<section>
+<div class="k">Điểm sáng tạo</div><h2>Mỗi dạng câu một cách trả lời</h2>
+<div class="g2">
+<div class="card"><h3>Truy vấn theo từng phương án</h3><p>Ngoài truy vấn gồm cả câu, hệ thống tìm thêm cho từng cặp câu hỏi và phương án, để phương án nào cũng có bằng chứng. Trên hai bộ tự soạn, bước này không làm đổi điểm khi hỏi trực tiếp.</p></div>
+<div class="card"><h3>Đọc xác suất, không sinh văn bản</h3><p>Câu một đáp án và đúng/sai: lấy xác suất của từng chữ cái ở token đầu tiên. Nhanh và cho điểm tin cậy.</p></div>
+<div class="card"><h3>Chấm từng phương án</h3><p>Câu nhiều đáp án: hỏi riêng "đúng hay sai" cho mỗi phương án, chọn các phương án đạt từ 0,3.</p></div>
+<div class="card"><h3>Giải công thức bằng Python</h3><p>Thời gian bit, trễ lan truyền, CRC, bit chẵn lẻ: tính chính xác bằng mã, chỉ trả lời khi đúng một phương án khớp.</p></div>
+</div>
+<div class="n">5</div></section>
+
+<section style="padding:36px 72px">
+<div class="k">Giao diện</div><h2 style="margin-bottom:14px">Đáp án kèm độ tin cậy và căn cứ trong sách</h2>
+<div style="display:grid;grid-template-columns:850px 1fr;gap:28px">
+<img src="ui.png" style="width:850px;border:1px solid #dcded4;border-radius:12px">
+<ul style="padding-top:6px"><li style="font-size:17px">Dán chữ, hoặc dán/kéo thả ảnh chụp câu hỏi</li>
+<li style="font-size:17px">Cảnh báo khi độ tin cậy thấp</li>
+<li style="font-size:17px">Xem đoạn giáo trình và trang sách gốc</li>
+<li style="font-size:17px">Loại một phương án rồi trả lời lại</li>
+<li style="font-size:17px">Đồng hồ 90 giây, phím tắt</li>
+<li style="font-size:17px">Máy tính 17 công thức dùng được không cần mô hình</li></ul></div>
+<div class="n">6</div></section>
+
+<section>
+<div class="k">Thực nghiệm</div><h2>Truy xuất từ giáo trình đóng góp lớn nhất</h2>
+<table><tr><th>Cấu hình</th><th>Bộ A (100 câu)</th><th>Bộ B (221 câu)</th></tr>
+<tr><td>Không dùng giáo trình</td><td>59%</td><td>76,0%</td></tr>
+<tr><td>Truy xuất, hỏi trực tiếp</td><td>70%</td><td>94,1%</td></tr>
+<tr><td>Chấm từng phương án cho mọi loại câu</td><td>94%</td><td>98,2%</td></tr>
+<tr><td>Kết hợp theo loại câu (ngưỡng 0,5)</td><td>94%</td><td>99,1%</td></tr>
+<tr class="hl"><td>Cấu hình dùng khi thi (ngưỡng 0,3)</td><td>95/100</td><td>219/221</td></tr></table>
+<p class="note">Hỏi trực tiếp chỉ trả về một chữ cái nên không thể đúng câu nhiều đáp án; đó là lý do hai dòng đầu thấp ở Bộ A.<br>
+10 câu mẫu của Ban tổ chức: 9/10 theo đáp án đội tự xác định. Bộ A và B do mô hình ngôn ngữ soạn từ giáo trình, đáp án chưa được người soát, nên lạc quan hơn đề thật.</p>
+<div class="n">7</div></section>
+
+<section>
+<div class="k">Ảnh chụp câu hỏi</div><h2>Đọc ảnh rồi trả lời, không cần gõ lại</h2>
+<div class="g3" style="margin-bottom:24px">
+<div class="card"><div class="big">64/66</div><p>ảnh có ghi nhãn loại câu trả lời đúng</p></div>
+<div class="card"><div class="big">36/44</div><p>ảnh không ghi nhãn trả lời đúng</p></div>
+<div class="card"><div class="big">8,9 s</div><p>thời gian trung vị mỗi ảnh, lâu nhất 32 s</p></div></div>
+<ul><li>110 ảnh dựng từ HTML theo năm kiểu trình bày, không phải ảnh chụp bằng máy ảnh.</li>
+<li>Lần đo đầu đúng 98/110; sau khi sửa tách câu đúng/sai không chữ cái và chạy lại 2 ảnh lỗi: 100/110.</li>
+<li>Lỗi còn lại chủ yếu: câu nhiều đáp án không có nhãn bị hiểu là một đáp án; người dùng chọn lại loại câu trên trang.</li></ul>
+<div class="n">8</div></section>
+
+<section>
+<div class="k">Bài học và hạn chế</div><h2>Đo trước khi giữ một ý tưởng</h2>
+<div class="g2">
+<div class="card"><h3>Đã thử và loại bỏ: đưa ảnh trang sách vào mô hình</h3><p>Trên 7 câu trong bộ mẫu, chỉ dùng văn bản đúng 7/7, kèm ảnh trang chỉ đúng 2/7. Ảnh trang nay chỉ để người dùng đối chiếu.</p></div>
+<div class="card"><h3>Hạn chế</h3><ul><li>Câu hỏi về quan hệ trong hình vẽ còn yếu.</li><li>Ngưỡng 0,3 chọn trên chính hai bộ câu hỏi.</li><li>Chưa thử trên GPU L40S.</li></ul></div></div>
+<p class="note" style="font-size:19px">Hướng tiếp theo: soát đáp án bằng người, bổ sung câu hỏi do người ra, mô tả hình vẽ khi chuẩn bị kho đoạn.</p>
+<div class="n">9</div></section>
+
+<section>
+<div class="k">Triển khai</div><h2>Một lệnh để chạy</h2>
+<div class="card" style="margin-bottom:20px"><p style="font-family:monospace;font-size:24px">docker compose up -d</p><p>Mở <code>http://&lt;máy chủ&gt;:9007</code></p></div>
+<ul><li>Image dựng từ <code>pytorch/pytorch:2.8.0-cuda12.6-cudnn9-runtime</code>, chứa mã, mô hình và kho đoạn.</li>
+<li>Mô hình nạp khi container khởi động, khoảng 15 giây trên máy thử.</li>
+<li>Chặn mọi lần tải từ mạng bằng <code>HF_HUB_OFFLINE</code>, <code>TRANSFORMERS_OFFLINE</code>, <code>USE_HUB_KERNELS=0</code>.</li>
+<li>Mã nguồn và báo cáo đầy đủ: <b>github.com/oktutay/ai4i-rag</b></li></ul>
+<div class="n">10</div></section>
+</html>
