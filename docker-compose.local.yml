@@ -1,0 +1,12 @@
+# Build tai cho va chay thu tren may co GPU NVIDIA (Docker Desktop + WSL2).
+services:
+  rag:
+    build: .
+    ports: ["9007:9007"]
+    environment:
+      EMBED_DEVICE: cpu      # RTX 3060 12 GB; bo dong nay tren GPU lon
+      HF_HUB_OFFLINE: "1"
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]

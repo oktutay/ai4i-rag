@@ -1,0 +1,16 @@
+s|36|Phương pháp truyền bit nào được dùng phổ biến trong các bus nội bộ của máy tính như bus địa chỉ, bus dữ liệu và bus điều khiển?|Truyền bit song song|Truyền bit nối tiếp|Truyền tải dải rộng|Truyền tải dải mang|A
+t|36|Tất cả các mạng truyền thông công nghiệp đều sử dụng phương pháp truyền bit nối tiếp.|D
+s|36|Khi khoảng cách giữa các đối tác truyền thông tăng lên, truyền bit song song gặp trở ngại lớn nào?|Vấn đề đồng bộ hóa tại nơi phát và nơi nhận tín hiệu|Độ tin cậy dữ liệu quá cao|Chỉ truyền được một bit mỗi lần|Không cần bộ chuyển đổi nào|A
+s|37|Các mạch UART thông dụng dùng bức điện gồm bao nhiêu bit (8 bit ký tự, bit khởi đầu, bit kết thúc và 1 bit kiểm tra chẵn lẻ)?|11 bit|8 bit|10 bit|12 bit|A
+t|37|Trong chế độ truyền không đồng bộ, bên gửi và bên nhận làm việc theo một nhịp chung.|S
+s|37|Trong chế độ truyền không đồng bộ, dữ liệu trao đổi thường được chia thành từng nhóm bao nhiêu bit, gọi là ký tự?|7 hoặc 8 bit|16 hoặc 32 bit|1 hoặc 2 bit|64 bit|A
+s|38|Đặc điểm của chế độ truyền hai chiều gián đoạn (half-duplex) là gì?|Mỗi trạm có thể gửi hoặc nhận nhưng không cùng một lúc, trên cùng một đường truyền vật lý|Mỗi trạm gửi và nhận cùng một lúc trên hai đường riêng|Thông tin chỉ được chuyển theo một chiều|Một trạm chỉ đóng vai trò bên phát trong suốt quá trình giao tiếp|A
+t|38|Chế độ truyền một chiều hầu như không có vai trò đối với mạng công nghiệp.|D
+s|39|Chế độ truyền hai chiều toàn phần chỉ thích hợp với kiểu liên kết nào?|Điểm-điểm, phù hợp với cấu trúc mạch vòng và hình sao|Cấu trúc bus|Chỉ cấu trúc cây|Mọi kiểu liên kết|A
+s|39|Chế độ truyền nào được sử dụng phổ biến trong mạng công nghiệp, ví dụ với chuẩn RS-485?|Hai chiều gián đoạn|Một chiều|Hai chiều toàn phần|Truyền dải rộng|A
+s|39|Phương thức truyền tải nào được dùng chủ yếu trong các hệ thống mạng truyền thông công nghiệp?|Truyền tải dải cơ sở|Truyền tải dải rộng|Truyền tải quang|Truyền tải vệ tinh|A
+t|40|Truyền tải dải rộng và kỹ thuật dồn kênh đóng vai trò quan trọng trong các hệ thống truyền thông công nghiệp.|S
+s|40|Truyền tải dải rộng sử dụng kỹ thuật nào để dùng đường truyền hiệu quả hơn?|Dồn kênh phân tần|Mã hóa Manchester|Bit chẵn lẻ|Token passing|A
+s|41|Kiểu liên kết nào có nhiều đối tác tham gia, trong đó chỉ một trạm chủ có khả năng phát còn các trạm tớ thu nhận cùng một lúc?|Điểm-nhiều điểm (multi-drop)|Điểm-điểm (point-to-point)|Nhiều điểm (multipoint)|Mạch vòng|A
+s|42|Khả năng liên kết nào là đặc trưng của mạng truyền thông công nghiệp?|Liên kết nhiều điểm|Chỉ liên kết điểm-điểm|Chỉ liên kết điểm-nhiều điểm|Không có kiểu nào|A
+m|42|Các dạng cấu trúc cơ bản của mạng là những dạng nào?|Bus|Mạch vòng (tích cực)|Hình sao|Cây|ABC

@@ -1,0 +1,12 @@
+s|255|Khi sử dụng nhiều nguồn cấp cho mạng, nguyên tắc tiếp đất nào được khuyến nghị?|Chỉ sử dụng đường tiếp đất tại một nguồn, tốt nhất gần trung tâm của mạng|Tiếp đất tại mọi nguồn|Không tiếp đất|Tiếp đất tại mỗi thiết bị|A
+s|255|Hầu hết các lỗi truyền thông khi chạy thử mạng liên quan tới những yếu tố nào?|Cáp truyền, trở đầu cuối, tiếp đất, nguồn cho mạng, địa chỉ và tốc độ truyền|Chỉ phần mềm ứng dụng|Chỉ vi xử lý của trạm chủ|Chỉ mô hình OSI|A
+m|258|Những hệ thống nào sau đây là ví dụ giải pháp bus thiết bị cho máy móc, với kiến trúc giao thức đơn giản, tiền định và giá thành thấp?|CAN|AS-i|Sercos|PROFIBUS-PA|ABC
+s|258|Đặc thù của các ngành công nghiệp khai thác và chế biến về mặt truyền dữ liệu là gì?|Quá trình liên tục diễn biến chậm, tần suất trao đổi thấp nhưng bức điện thường dài|Tần suất trao đổi rất cao, bức điện ngắn|Chỉ cần tốc độ Gbit/s|Không cần tính tiền định|A
+s|258|Hai công nghệ bus trường đi đầu trong tự động hóa quá trình là gì?|Foundation Fieldbus H1 và PROFIBUS-PA|INTERBUS và DeviceNet|AS-i và CAN|Modbus và RS-232|A
+s|258|Giải pháp mạng tiêu biểu cho tự động hóa xí nghiệp (công nghiệp chế tạo, lắp ráp) là gì?|INTERBUS, DeviceNet, PROFIBUS-DP và AS-i|Foundation Fieldbus H1 và PROFIBUS-PA|Chỉ Ethernet|Chỉ RS-232|A
+t|258|Công nghiệp xi măng thuộc nhóm công nghiệp chế biến và khai thác.|D
+s|261|Đối tượng của chuẩn IEC 61131-5 là gì?|Các dịch vụ do PLC thực hiện hoặc yêu cầu từ thiết bị khác, tức giao tiếp giữa các PLC hoặc giữa PLC và thiết bị khác|Cáp truyền dẫn quang|Lớp vật lý của Ethernet|Mã hóa bit Manchester|A
+s|264|Trong IEC 61131-5, PLC dùng các khối chức năng nào để gửi báo động cần xác nhận và không cần xác nhận?|ALARM và NOTIFY|SEND và RCV|CONNECT|STATUS|A
+s|264|Trong IEC 61131-5, PLC dùng khối chức năng nào để quản lý các mối liên kết?|CONNECT|ALARM|NOTIFY|SEND|A
+s|264|OPC (OLE for Process Control) dựa trên mô hình đối tượng thành phần nào?|(D)COM của Microsoft|CORBA của OMG|Java RMI|ASN.1|A
+s|264|Tích hợp theo chiều dọc đòi hỏi khả năng kết nối giữa các ứng dụng cơ sở với những ứng dụng cao cấp nào?|SCADA, HMI và MES|Chỉ cảm biến|Chỉ cáp truyền|Chỉ bộ lặp|A

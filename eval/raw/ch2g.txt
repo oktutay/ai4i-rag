@@ -1,0 +1,14 @@
+s|95|Trong phương pháp điều chế dịch tần số FSK, trạng thái logic 0 và 1 được mã hóa bằng gì?|Hai tần số khác nhau|Hai mức biên độ khác nhau|Hai độ rộng xung khác nhau|Hai pha khác nhau|A
+s|95|Nhược điểm của phương pháp FSK là gì?|Tần số tín hiệu tương đối cao, gây nhiễu ra ngoài và hạn chế việc tăng tốc độ truyền|Không bền vững đối với nhiễu|Không thể đồng tải nguồn qua đường truyền|Không thể đồng bộ nhịp|A
+t|95|Phương pháp truyền dẫn nối tiếp, không đồng bộ được sử dụng chủ yếu trong các hệ thống mạng truyền thông công nghiệp.|D
+s|97|Hai phương thức truyền dẫn tín hiệu cơ bản trong các hệ thống truyền thông công nghiệp là gì?|Chênh lệch đối xứng và không đối xứng (đơn cực)|Song song và nối tiếp|Đồng bộ và không đồng bộ|Dải cơ sở và dải mang|A
+s|97|Ưu điểm của phương thức truyền dẫn không đối xứng là gì?|Chỉ cần một đường dây đất chung cho nhiều kênh tín hiệu, tiết kiệm dây dẫn|Chống nhiễu tốt nhất|Truyền được khoảng cách xa nhất|Không cần dây đất|A
+s|99|Theo chuẩn, điện áp chênh lệch đầu ra Vod tối thiểu của bộ kích thích phải đạt bao nhiêu?|1,5 V|0,2 V|5 V|15 V|A
+s|99|Bộ thu trong truyền dẫn chênh lệch đối xứng chỉ cần mức điện áp tối thiểu bao nhiêu để xác định trạng thái logic?|200 mV|1,5 V|3 V|12 V|A
+s|101|RS-232 sử dụng phương thức truyền dẫn nào?|Không đối xứng (một dây dẫn so với đất)|Chênh lệch đối xứng|Truyền dải rộng|Truyền quang|A
+s|101|Theo giáo trình, mức điện áp nào của RS-232 ứng với giá trị logic 0?|Từ 3 V đến 15 V|Từ -15 V đến -3 V|Từ -3 V đến 3 V|Từ 0 V đến 3 V|A
+t|101|Khoảng điện áp từ -3 V tới 3 V trong RS-232 là phạm vi không được định nghĩa, tín hiệu phải vượt qua nhanh khi chuyển trạng thái logic.|D
+s|101|Đa số các hệ thống RS-232 hiện nay chỉ hỗ trợ tới tốc độ nào, với chiều dài cho phép 30-50 m?|19,2 kBd|1 Mbd|10 Mbd|100 kBd|A
+s|104|Chế độ làm việc của RS-232 là gì, và cần tối thiểu bao nhiêu dây dẫn?|Hai chiều toàn phần, tối thiểu 3 dây|Hai chiều gián đoạn, tối thiểu 2 dây|Một chiều, 1 dây|Hai chiều toàn phần, tối thiểu 8 dây|A
+s|108|Chuẩn RS-485 giới hạn số tải đơn vị tối đa trên một bộ kích thích là bao nhiêu?|32|8|64|128|A
+c|108|Theo chuẩn RS-485, bộ kích thích phải đảm bảo dòng tổng cộng 60 mA. Hai trở đầu cuối 120 Ω mắc song song tạo tải bao nhiêu và dòng tương đương bao nhiêu (điện áp tối thiểu 1,5 V)?|Tải 60 Ω, dòng 25 mA|Tải 240 Ω, dòng 6,25 mA|Tải 120 Ω, dòng 12,5 mA|Tải 60 Ω, dòng 90 mA|A

@@ -1,0 +1,12 @@
+s|178|Tốc độ truyền tối đa của CAN là bao nhiêu ở khoảng cách 40 m và 1000 m tương ứng?|1 Mbit/s ở 40 m và 50 kbit/s ở 1000 m|10 Mbit/s ở 40 m và 1 Mbit/s ở 1000 m|125 kbit/s ở 40 m và 125 kbit/s ở 1000 m|1 Gbit/s ở 40 m và 1 Mbit/s ở 1000 m|A
+s|178|Số trạm tối đa thông thường của mạng CAN với cấu trúc đường thẳng dùng đôi dây xoắn là bao nhiêu?|64|32|128|256|A
+s|178|Trong CAN, khi bit trội và bit lặn được phát đồng thời thì tín hiệu trên bus có mức nào?|Mức trội (bit trội lấn át)|Mức lặn|Mức không xác định|Mức bằng 0,5|A
+s|178|Điểm đặc trưng của CAN so với hầu hết các hệ thống bus trường khác là gì?|Định địa chỉ và giao tiếp hướng đối tượng, thông báo được nhận diện bằng mã căn cước chứ không phải địa chỉ trạm đích|Giao tiếp dựa trên địa chỉ trạm đích|Chỉ có hai trạm trong mạng|Chỉ dùng cáp quang|A
+s|178|Một trạm yêu cầu trạm khác gửi dữ liệu trong CAN bằng cách gửi loại khung nào?|REMOTE FRAME|DATA FRAME|OVERLOAD FRAME|ERROR FRAME|A
+s|180|Mỗi khung dữ liệu CAN có thể mang từ 0 tới bao nhiêu byte dữ liệu sử dụng?|8 byte|64 byte|256 byte|1500 byte|A
+s|180|Ô phân xử của CAN dài bao nhiêu bit đối với dạng khung chuẩn và dạng khung mở rộng?|12 bit và 32 bit|8 bit và 16 bit|11 bit và 29 bit|16 bit và 64 bit|A
+s|183|CAN sử dụng phương pháp truy nhập môi trường nào?|CSMA/CA, điều khiển phân kênh theo từng bit|CSMA/CD|Token Passing|Master/Slave|A
+s|183|Trong CAN, thông báo có mã căn cước (ID) như thế nào thì có mức ưu tiên cao hơn?|Mã căn cước càng bé thì mức ưu tiên càng cao|Mã căn cước càng lớn thì mức ưu tiên càng cao|Mọi mã có ưu tiên như nhau|Ưu tiên tính theo địa chỉ trạm|A
+t|183|Khi một DATA FRAME và một REMOTE FRAME có cùng mã căn cước va chạm nhau thì DATA FRAME được ưu tiên.|D
+s|186|CANopen phát triển thêm chức năng quan trọng nào cho dữ liệu lớn hơn 8 byte?|Phương pháp phân đoạn các khối dữ liệu lớn hơn 8 byte|Tăng số byte của khung CAN lên 64|Bỏ cơ chế phân xử|Truyền dữ liệu bằng cáp quang|A
+s|186|So sánh giữa DeviceNet và CANopen, cách nào mô tả đúng?|DeviceNet hoạt động hướng theo kiểu liên kết (connection-oriented) nhiều hơn, CANopen hướng theo kiểu thông báo|DeviceNet hướng thông báo, CANopen hướng liên kết|Cả hai hoàn toàn dựa trên địa chỉ trạm|Cả hai không dùng CAN|A

@@ -1,0 +1,12 @@
+s|43|Ưu điểm chính khiến cấu trúc bus phổ biến nhất trong các hệ thống mạng truyền thông công nghiệp là gì?|Tiết kiệm dây dẫn, đơn giản và dễ thực hiện|Không cần phương pháp truy nhập bus|Không bao giờ có xung đột tín hiệu|Một trạm hỏng làm ngừng cả mạng|A
+t|43|Trong cấu trúc bus, khi một trạm không làm việc (do hỏng hóc, cắt nguồn) thì phần mạng còn lại vẫn hoạt động bình thường.|D
+m|44|Những nhược điểm nào sau đây thuộc về cấu trúc bus?|Phải gán địa chỉ logic thủ công cho từng trạm|Phải hạn chế số trạm trong một đoạn mạng và dùng bộ lặp khi mở rộng|Phản xạ tín hiệu ở hai đầu dây nên cần trở đầu cuối|Mỗi nút đồng thời là một bộ khuếch đại nên không thể mở rộng khoảng cách|ABC
+s|44|Để khắc phục hiện tượng phản xạ tại hai đầu dây trong cấu trúc bus đường thẳng, người ta làm gì?|Chặn hai đầu dây bằng hai trở đầu cuối|Dùng thêm bộ khuếch đại ở mỗi trạm|Chuyển sang truyền bit song song|Dùng cáp quang|A
+s|44|Trong cấu trúc mạch vòng (tích cực), tín hiệu được truyền như thế nào?|Theo một chiều qui định, mỗi trạm nhận từ trạm đứng trước và chuyển tiếp sang trạm đứng sau|Tới tất cả các trạm cùng lúc theo mọi hướng|Chỉ qua một trạm trung tâm|Theo hai chiều đồng thời trên cùng một dây|A
+s|44|Ưu điểm cơ bản của cấu trúc mạch vòng là gì?|Mỗi nút đồng thời là một bộ khuếch đại nên có thể thực hiện với khoảng cách và số trạm rất lớn|Tốn ít dây dẫn nhất|Một trạm hỏng không ảnh hưởng gì tới mạng|Không cần phương pháp kiểm soát truy nhập|A
+s|45|Cấu trúc mạch vòng thực chất dựa trên cơ sở loại liên kết nào nên thích hợp với cáp quang, tia hồng ngoại?|Liên kết điểm-điểm|Liên kết nhiều điểm|Liên kết điểm-nhiều điểm|Liên kết logic duy nhất|A
+s|45|Để mạng mạch vòng tiếp tục hoạt động khi có sự cố đứt dây, cần có điều kiện nào?|Một đường dây dự phòng, ví dụ như ở FDDI|Tăng tốc độ truyền|Thêm trở đầu cuối|Chuyển sang cấu trúc bus|A
+m|46|Những hệ thống nào sau đây dùng cấu trúc mạch vòng, có độ tin cậy cao?|INTERBUS|Token-Ring (IBM)|FDDI|PROFIBUS|ABC
+s|47|Nhược điểm nghiêm trọng của cấu trúc hình sao là gì?|Sự cố ở trạm trung tâm làm tê liệt toàn bộ hoạt động truyền thông của mạng|Không thể gán địa chỉ|Không dùng được cáp quang|Mọi trạm phải luôn nghe đường truyền|A
+t|47|Cấu trúc cây thực chất là một cấu trúc cơ bản độc lập, không phải sự liên kết của các mạng con.|S
+s|47|Các hệ thống Ethernet công nghiệp ngày nay sử dụng phổ biến cấu trúc nào kết hợp với kỹ thuật chuyển mạch?|Cấu trúc hình sao|Cấu trúc mạch vòng không tích cực|Daisy-chain|Cấu trúc điểm-điểm đơn lẻ|A

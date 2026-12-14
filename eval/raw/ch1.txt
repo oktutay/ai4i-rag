@@ -1,0 +1,12 @@
+s|17|So với mạng máy tính thông thường, mạng truyền thông công nghiệp có yêu cầu cao hơn về điều gì?|Tính năng thời gian thực, độ tin cậy và khả năng tương thích|Độ bảo mật|Phạm vi trải rộng|Độ phức tạp của kiến trúc giao thức|A
+t|17|Kiến trúc giao thức của các mạng máy tính phổ thông thường phức tạp hơn so với kiến trúc giao thức của các mạng công nghiệp.|D
+m|18|Những lợi ích nào sau đây có được khi dùng bus trường thay cho cách nối điểm-điểm cổ điển?|Đơn giản hóa cấu trúc liên kết giữa các thiết bị|Tiết kiệm dây nối và công thiết kế, lắp đặt|Nâng cao độ tin cậy và độ chính xác của thông tin|Loại bỏ hoàn toàn nhu cầu chẩn đoán lỗi|ABC
+s|19|Trong điều khiển quá trình, các hệ thống bus trường đã dần thay thế loại kết nối nào?|Mạch dòng tương tự (current loop) 4-20mA|Cáp quang|Ethernet|RS-232|A
+s|20|Trong mô hình phân cấp chức năng của công ty sản xuất công nghiệp, tương ứng với năm cấp chức năng là bao nhiêu cấp của hệ thống truyền thông?|4|5|3|6|A
+s|21|Thời gian phản ứng tiêu biểu của bus trường nằm trong phạm vi nào?|Từ 0,1 tới vài miligiây|Vài trăm miligiây|Vài giây|Vài phút|A
+m|21|Những hệ thống nào sau đây là hệ thống bus cảm biến/chấp hành tiêu biểu?|DeviceNet|AS-i|EIB|ATM|ABC
+s|22|Tốc độ truyền thông tiêu biểu của bus hệ thống nằm trong phạm vi nào?|Từ vài trăm kbit/s đến vài Mbit/s|Vài bit/s|Hàng Gbit/s|Dưới 1 kbit/s|A
+s|22|Do yêu cầu về tốc độ truyền thông và khả năng kết nối dễ dàng nhiều loại máy tính, hầu hết các kiểu bus hệ thống thông dụng dựa trên nền nào?|Ethernet|CAN|RS-485|AS-i|A
+s|23|Hai loại mạng được dùng phổ biến cho mạng xí nghiệp là gì?|Ethernet và Token-Ring|PROFIBUS và CAN|AS-i và Modbus|FDDI và ATM|A
+t|23|Mạng xí nghiệp yêu cầu nghiêm ngặt về tính năng thời gian thực giống như các hệ thống bus cấp dưới.|S
+s|23|Công nghệ nào sau đây là ví dụ công nghệ tiên tiến được áp dụng ở mạng công ty?|Fast Ethernet, FDDI, ATM|AS-i, DeviceNet|RS-232, RS-422|Bitbus, EIB|A

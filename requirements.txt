@@ -1,0 +1,9 @@
+# torch 2.8.0 and torchvision come with the base image
+transformers==5.27.1
+accelerate==1.16.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+pillow==13.0.0
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4

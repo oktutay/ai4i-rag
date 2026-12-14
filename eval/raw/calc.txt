@@ -1,0 +1,10 @@
+c|33|Tốc độ truyền bit là 1 Mbit/s (mỗi nhịp truyền 1 bit). Thời gian bit (chu kỳ bit) TB bằng bao nhiêu?|1 µs|10 µs|0,1 µs|1 ms|A
+c|33|Một hệ thống có tần số nhịp f = 1 MHz và mỗi nhịp truyền đi n = 2 bit. Tốc độ bit v bằng bao nhiêu?|2 Mbit/s|1 Mbit/s|0,5 Mbit/s|4 Mbit/s|A
+c|34|Theo công thức của giáo trình (Ts = l / 200.000.000 giây, l tính bằng mét), thời gian lan truyền tín hiệu trên cáp dài 400 m bằng bao nhiêu?|2 µs|4 µs|0,2 µs|20 µs|A
+c|34|Tuyến cáp dài l = 300 m, tốc độ truyền v = 1 Mbit/s (mỗi nhịp 1 bit), dùng công thức Ts = l/200.000.000 s. Tỷ số TS/TB bằng bao nhiêu?|1,5|0,5|3,0|0,15|A
+c|34|Cáp cách điện Polyethylen có hằng số điện môi ε = 2,3 thì hệ số giảm tốc độ truyền k xấp xỉ bao nhiêu?|0,67|0,43|1,52|2,3|A
+c|80|Theo điều kiện của CSMA/CA (TB phải lớn hơn hai lần Ts), với cáp dài 100 m (Ts = l/200.000.000 s) thì tốc độ bit tối đa (giới hạn trên) bằng bao nhiêu?|1 Mbit/s|10 Mbit/s|2 Mbit/s|500 kbit/s|A
+c|37|Một ký tự UART gồm bức điện 11 bit được truyền ở tốc độ 9600 bit/s. Thời gian truyền một ký tự xấp xỉ bao nhiêu?|1,146 ms|0,115 ms|11,46 ms|1 ms|A
+c|89|Phương pháp CRC với đa thức G = 1011. Thông tin nguồn I = 1001 thì phần dư R (3 bit) bằng bao nhiêu?|110|011|101|111|A
+c|89|Phương pháp CRC với đa thức G = 1011. Thông tin nguồn I = 101101 thì phần dư R (3 bit) bằng bao nhiêu?|011|110|101|000|A
+c|85|Dùng parity lẻ cho dãy bit nguyên bản 1001101 (có bốn bit 1). Bit chẵn lẻ p cần thêm vào là gì?|p = 1|p = 0|p = 2|Không thể xác định|A

@@ -1,0 +1,12 @@
+c|83|Thời gian trung bình giữa hai lần lỗi (MTBF) được tính theo công thức nào, với n là chiều dài bức điện (bit), v là tốc độ truyền (bit/s) và R là tỉ lệ lỗi còn lại?|T = n / (v · R)|T = n · v · R|T = v / (n · R)|T = R / (n · v)|A
+s|83|Khoảng cách Hamming (HD) là thông số đặc trưng cho điều gì?|Độ bền vững của một mã dữ liệu, tức khả năng phát hiện lỗi của phương pháp bảo toàn dữ liệu|Tốc độ truyền dữ liệu|Chiều dài tối đa của bức điện|Số trạm tối đa trong mạng|A
+t|85|Bit chẵn lẻ một chiều phát hiện được trường hợp có hai bit trong bức điện bị đảo.|S
+c|85|Dùng parity chẵn, dãy bit nguyên bản 1001101 sẽ được gửi đi thành dãy bit nào sau khi thêm bit chẵn lẻ vào cuối?|10011010|10011011|11001101|01001101|A
+t|86|Với bit chẵn lẻ hai chiều, nếu chỉ một bit bị đảo thì lỗi không chỉ được phát hiện mà còn định vị và sửa được.|D
+c|89|Với thông tin nguồn I = 110101 và đa thức qui ước G = 1011 (x³ + x + 1), phần dư R của phép chia CRC là gì?|111|101|011|000|A
+s|89|Phép chia đa thức nhị phân trong phương pháp CRC được thực hiện bằng phép toán nào?|Phép trừ không có nhớ, tức phép logic XOR|Phép cộng có nhớ|Phép nhân ma trận|Phép dịch bit và so sánh biên độ|A
+s|90|Theo tiêu chuẩn DIN 19244, với mã (8i+8, 8i) và i = 7 byte dữ liệu, ta có mã (m, n) nào?|(64, 56)|(56, 64)|(64, 8)|(15, 7)|A
+c|90|Với n = 5 như ở CAN-Bus, thông tin nguồn 0111111 sau khi nhồi bit sẽ được gửi đi thành dãy nào?|01111101|01111110|01111111|00111111|A
+s|93|Phương pháp mã hóa bit nào được sử dụng phổ biến nhất trong các hệ thống bus trường?|NRZ (Non-Return To Zero)|RZ|Manchester|FSK|A
+s|93|Tại sao NRZ không thích hợp cho việc đồng bộ hóa?|Vì một dãy bit 0 hoặc 1 liên tục không làm thay đổi mức tín hiệu|Vì tần số tín hiệu quá cao|Vì mức tín hiệu quay về không sau mỗi nhịp|Vì cần hai đường dây|A
+t|93|Các phương pháp mã hóa điều tần bền vững với nhiễu hơn các phương pháp mã hóa điều biên.|D

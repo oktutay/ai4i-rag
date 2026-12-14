@@ -1,0 +1,14 @@
+s|49|Dịch vụ truyền thông có xác nhận đòi hỏi sử dụng những nguyên hàm dịch vụ nào?|Cả bốn: yêu cầu, chỉ thị, đáp ứng và xác nhận|Chỉ yêu cầu và chỉ thị|Chỉ đáp ứng và xác nhận|Chỉ yêu cầu|A
+t|49|Dịch vụ không xác nhận bỏ qua nguyên hàm đáp ứng (response) và xác nhận (confirmation).|D
+m|50|Một qui chuẩn giao thức bao gồm những thành phần nào?|Cú pháp (syntax)|Ngữ nghĩa (semantic)|Định thời (timing)|Định tuyến (routing)|ABC
+s|50|Thành phần nào của giao thức qui định cấu trúc bức điện, gói dữ liệu dùng khi trao đổi?|Cú pháp|Ngữ nghĩa|Định thời|Định tuyến|A
+s|50|Thành phần định thời (timing) của giao thức qui định điều gì?|Trình tự, thủ tục giao tiếp, chế độ truyền và tốc độ truyền thông|Cấu trúc bức điện|Ý nghĩa từng phần trong bức điện|Phương pháp mã hóa bit|A
+s|52|Tốc độ truyền thông tiêu biểu đối với giao thức HDLC nằm trong khoảng nào?|Từ 9,6 kbit/s đến 2 Mbit/s|Từ 1 đến 10 Gbit/s|Dưới 100 bit/s|Từ 100 Mbit/s đến 1 Gbit/s|A
+s|52|Trong giao thức UART, giá trị của bit khởi đầu và bit kết thúc là gì?|Bit khởi đầu luôn là 0, bit kết thúc luôn là 1|Bit khởi đầu luôn là 1, bit kết thúc luôn là 0|Cả hai luôn là 0|Cả hai luôn là 1|A
+s|52|Trong UART, nếu chọn parity chẵn thì bit chẵn lẻ P bằng 0 khi nào?|Khi tổng số bit 1 là chẵn|Khi tổng số bit 1 là lẻ|Khi tổng số bit 0 là chẵn|Luôn bằng 0|A
+s|54|Năm 1983 tổ chức chuẩn hóa quốc tế ISO đưa ra chuẩn nào với mô hình qui chiếu OSI?|ISO 7498|IEC 61158|IEEE 802.3|ISO 9000|A
+t|54|ISO/OSI là một chuẩn thống nhất và chi tiết về giao thức và dịch vụ truyền thông cho mọi hệ thống.|S
+s|57|Lớp nào là lớp trên cùng trong mô hình OSI?|Lớp ứng dụng|Lớp biểu diễn dữ liệu|Lớp phiên|Lớp giao vận|A
+s|60|Lớp nào của mô hình OSI không có ý nghĩa đối với một hệ thống truyền thông công nghiệp?|Lớp mạng|Lớp ứng dụng|Lớp liên kết dữ liệu|Lớp vật lý|A
+s|60|Trách nhiệm chính của lớp mạng trong mô hình OSI là gì?|Tìm đường đi tối ưu (routing) cho việc vận chuyển dữ liệu|Mã hóa bit|Biểu diễn dữ liệu|Cung cấp dịch vụ cho chương trình ứng dụng|A
+t|60|Các bộ router thông dụng trong liên kết mạng có vai trò quan trọng trong các hệ thống bus trường.|S

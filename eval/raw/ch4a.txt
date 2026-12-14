@@ -1,0 +1,17 @@
+s|165|Dịch vụ quản lý ngữ cảnh (Context Management) của PROFIBUS-FMS quản lý điều gì?|Các mối liên kết (tạo nối, ngắt nối)|Danh mục các đối tượng|Thiết bị trường ảo|Báo cáo sự kiện|A
+s|165|PROFIBUS-DP được phát triển nhằm đáp ứng yêu cầu cao về điều gì?|Tính năng thời gian trong trao đổi dữ liệu dưới cấp trường|Bảo mật dữ liệu|Truyền tệp dung lượng lớn|Quản lý ngữ cảnh|A
+s|165|PROFIBUS-DP chủ yếu trao đổi dữ liệu theo cơ chế nào?|Tuần hoàn theo cơ chế chủ/tớ|Ngẫu nhiên CSMA/CD|Chỉ Token Passing|Điểm-điểm không có chủ|A
+s|165|Đối chiếu với mô hình OSI, PROFIBUS-DP chỉ thực hiện các lớp nào?|Lớp 1 và 2|Lớp 1 đến 7|Lớp 3 và 4|Lớp 5, 6 và 7|A
+s|165|DDLM trong PROFIBUS-DP là viết tắt của gì?|Direct Data Link Mapper|Direct Device Layer Module|Dynamic Data Link Manager|Distributed Data Line Model|A
+s|167|Trạm chủ DP cấp 1 (DPM1) thông thường là thiết bị nào?|Các bộ điều khiển trung tâm như PLC hoặc PC|Máy lập trình và công cụ chẩn đoán|Thiết bị vào/ra|Cảm biến|A
+s|167|Trạm chủ DP cấp 2 (DPM2) gồm các thiết bị nào?|Máy lập trình, công cụ cấu hình và vận hành, chẩn đoán hệ thống bus|Chỉ các thiết bị vào/ra|Chỉ các cảm biến|Chỉ các van|A
+t|167|Trạm tớ DP (DP-Slave) không có vai trò kiểm soát truy nhập bus.|D
+s|167|Với thiết bị của các hãng khác, công cụ cấu hình PROFIBUS đòi hỏi tập tin mô tả đi kèm nào?|Tập tin GSD|Tập tin DLL|Tập tin GIF|Tập tin XML của OPC|A
+s|167|Ở trạng thái STOP của trạm chủ PROFIBUS-DP, điều gì xảy ra?|Không truyền dữ liệu sử dụng giữa trạm chủ và trạm tớ, chỉ có thể chẩn đoán và tham số hóa|Truyền dữ liệu đầu ra bình thường|Chỉ truyền dữ liệu đầu vào|Tất cả trạm tớ bị ngắt khỏi bus|A
+s|170|Lệnh SYNC trong PROFIBUS-DP có tác dụng gì?|Đưa nhóm trạm tớ về chế độ đồng bộ hóa đầu ra, giữ nguyên đầu ra cho tới lệnh SYNC tiếp theo|Đồng bộ hóa đầu vào|Dừng toàn bộ mạng|Xóa cấu hình trạm tớ|A
+s|170|Lệnh FREEZE trong PROFIBUS-DP có tác dụng gì?|Đưa nhóm trạm tớ về chế độ đồng bộ hóa đầu vào, không cho cập nhật vùng nhớ đệm đầu vào|Đồng bộ hóa đầu ra|Khởi động lại trạm tớ|Chuyển trạm chủ sang STOP|A
+s|170|Mỗi khe cắm trong PROFIBUS-DP cho phép truy nhập tối đa bao nhiêu tập dữ liệu không tuần hoàn?|256|16|64|1024|A
+s|172|Phiên bản DP-V2 bổ sung chế độ nào để đáp ứng điều khiển chuyển động đòi hỏi thời gian thực cao?|Chế độ đẳng thời (isochronous mode), kết hợp chủ/tớ với TDMA|Chế độ không đồng bộ|Chế độ CSMA/CD|Chế độ Token Ring|A
+s|172|PROFIBUS-PA dùng kỹ thuật truyền dẫn và tốc độ truyền cố định nào?|MBP theo IEC 1158-2, 31,25 kbit/s|RS-485, 12 Mbit/s|RS-232, 19,2 kBd|CAN, 1 Mbit/s|A
+s|172|PROFIBUS-PA thích hợp nhất với lĩnh vực nào?|Các ngành công nghiệp chế biến, đặc biệt hóa chất và hóa dầu|Tự động hóa tòa nhà|Công nghiệp chế tạo ô tô|Truyền hình cáp|A
+s|175|Khi nào PROFIBUS được IEC chuẩn hóa quốc tế trong IEC 61158 (một trong tám hệ thống bus trường)?|Cuối năm 1999|Năm 1983|Năm 2006|Đầu những năm 1970|A

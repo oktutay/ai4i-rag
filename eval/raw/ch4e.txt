@@ -1,0 +1,13 @@
+s|241|Cáp thu phát giữa bộ thu phát và card giao diện mạng Ethernet dài tới bao nhiêu và chứa mấy đôi dây xoắn bọc lót?|Tới 50 mét, tối đa năm đôi dây|Tới 500 mét, hai đôi dây|Tới 5 mét, một đôi dây|Tới 100 mét, bốn đôi dây|A
+s|241|Với 10BASE2, card giao diện mạng được nối với cáp đồng trục qua loại bộ nối nào?|Bộ nối thụ động BNC hình chữ T|Phích cắm Sub-D|Bộ nối quang OLM|Phích cắm RJ-11|A
+t|241|Với 10BASE-T, việc bổ sung hoặc tách một trạm ra khỏi mạng cũng như việc phát hiện lỗi cáp truyền rất đơn giản.|D
+s|244|Theo đặc tả Ethernet, mã 0800H trong ô tiếp sau phần địa chỉ chỉ giao thức nào?|IP (Internet Protocol)|ARP (Address Resolution Protocol)|TCP|HDLC|A
+s|244|Theo chuẩn IEEE 802.3, ô tiếp sau phần địa chỉ chứa thông tin gì?|Số byte dữ liệu (từ 0 tới 1500)|Mã giao thức chuyển gói phía trên|Địa chỉ IP|Mã CRC|A
+s|244|Chuẩn 802.3 qui định chiều dài khung tối thiểu (không kể phần mở đầu và byte SFD) là bao nhiêu?|64 byte (51,2 µs)|32 byte|46 byte|1500 byte|A
+s|244|Mã kiểm lỗi CRC ở ô cuối của khung MAC Ethernet dài bao nhiêu bit?|32 bit|16 bit|8 bit|64 bit|A
+c|244|Theo điều kiện ràng buộc của CSMA/CD (v·l ≤ 100.000.000·n, với v tốc độ bit/s, l khoảng cách m, n độ dài bức điện bit), để đảm bảo tốc độ 10 Mbit/s và khoảng cách 2500 m thì một bức điện phải dài hơn bao nhiêu?|250 bit (32 byte)|2500 bit|25 bit|1000 bit|A
+c|244|Khe thời gian của Ethernet 10 Mbit/s tính cho tối đa 2,5 km đường truyền và bốn bộ lặp là 512 thời gian bit. Giá trị đó bằng bao nhiêu micro giây?|51,2 µs|5,12 µs|512 µs|0,512 µs|A
+s|244|Sau lần xung đột đầu tiên, mỗi trạm Ethernet chọn ngẫu nhiên chờ bao nhiêu khe thời gian trước khi thử lại?|0 hoặc 1 lần khe thời gian|Luôn 1 lần|Luôn 2 lần|Từ 0 đến 1023 lần|A
+s|247|Mục đích của việc dùng bộ chuyển mạch (switch) trong mạng LAN 802.3 là gì?|Phân vùng xung đột và vì thế hạn chế xung đột|Tăng độ dài khung|Thay thế cáp bằng không dây|Loại bỏ giao thức MAC|A
+s|247|Fast Ethernet được chuẩn hóa trong chuẩn nào và có tốc độ bao nhiêu?|IEEE 802.3u, 100 Mbit/s|IEEE 802.3, 10 Mbit/s|IEEE 802.5, 4 Mbit/s|IEEE 802.4, 1 Mbit/s|A
+s|250|Các khối chức năng linh hoạt (FFB) của Foundation Fieldbus HSE có thể được tạo bằng ngôn ngữ chuẩn nào?|Các ngôn ngữ chuẩn định nghĩa trong IEC 61131-3|HTML|ASN.1|Chỉ ngôn ngữ C của OMG|A

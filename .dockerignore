@@ -1,0 +1,16 @@
+kaggle
+tools
+venv
+data/ocr_tesseract
+data/ocr_qwen
+data/smoke
+data/tessdata
+data/*.log
+*.pdf
+*.docx
+.venv
+**/.cache
+**/__pycache__
+*.log
+data/report_*.json
+eval

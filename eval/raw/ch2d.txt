@@ -1,0 +1,13 @@
+m|63|Theo giáo trình, kiến trúc giao thức TCP/IP được sắp xếp thành năm lớp độc lập. Những lớp nào sau đây thuộc năm lớp đó?|Lớp ứng dụng|Lớp vận chuyển|Lớp Internet|Lớp biểu diễn dữ liệu|ABC
+s|63|TCP/IP là kết quả nghiên cứu và phát triển giao thức trong mạng chuyển mạch gói thử nghiệm mang tên nào?|Arpanet|Ethernet|Token-Ring|FDDI|A
+t|63|Có một mô hình giao thức được công bố chính thức cho TCP/IP, giống như OSI.|S
+s|63|Giao thức nào ở lớp ứng dụng của TCP/IP dùng cho quản trị mạng?|SNMP|SMTP|FTP|TELNET|A
+s|66|Chuẩn MMS (ISO/IEC 9506) định nghĩa hơn bao nhiêu dịch vụ truyền thông thông dụng cho các hệ thống bus?|Hơn 80 dịch vụ|Hơn 8 dịch vụ|Hơn 800 dịch vụ|Hơn 20 dịch vụ|A
+s|66|FMS của PROFIBUS là tập con các dịch vụ của chuẩn nào?|MMS|HDLC|UART|ASN.1|A
+s|66|MMS sử dụng chuẩn lớp biểu diễn dữ liệu nào để đặc tả cấu trúc các thông báo?|ASN.1 (ISO 8824)|HDLC|UART|RS-485|A
+s|69|Trong mạng có cấu trúc bus, tại một thời điểm có bao nhiêu thành viên được phép gửi thông tin trên đường dẫn?|Chỉ một|Hai|Tất cả|Số lượng không hạn chế|A
+s|71|Các phương pháp truy nhập bus tiền định gồm những phương pháp nào?|Master/Slave, TDMA và Token Passing|CSMA/CD và CSMA/CA|Chỉ CSMA/CD|Chỉ CSMA/CA|A
+m|71|Những phương pháp truy nhập bus nào sau đây thuộc nhóm ngẫu nhiên?|CSMA/CD|CSMA/CA|TDMA|Token Passing|AB
+t|71|Với các phương pháp tiền định, nếu mỗi hoạt động truyền thông bị hạn chế về thời gian hoặc độ dài dữ liệu thì thời gian đáp ứng tối đa và chu kỳ bus có thể tính toán được.|D
+s|73|Nhược điểm của phương pháp chủ/tớ là gì?|Hiệu suất trao đổi thông tin giữa các trạm tớ bị giảm do dữ liệu phải đi qua trạm chủ|Việc kết nối các trạm tớ rất phức tạp và đắt|Thời gian đáp ứng không thể dự đoán|Không dùng được cho cấu trúc bus|A
+s|73|Ưu điểm của phương pháp chủ/tớ là gì?|Việc kết nối mạng các trạm tớ đơn giản, đỡ tốn kém vì gần như toàn bộ trí tuệ tập trung ở trạm chủ|Các trạm tớ trao đổi trực tiếp không qua trạm chủ|Không có điểm trung tâm|Không cần kiểm soát truy nhập|A

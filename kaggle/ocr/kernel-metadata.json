@@ -1,0 +1,14 @@
+{
+  "id": "anhtu999/ai4i-ocr",
+  "title": "ai4i-ocr",
+  "code_file": "main.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["anhtu999/ai4i-mcn-book"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

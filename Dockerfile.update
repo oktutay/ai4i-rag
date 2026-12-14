@@ -1,0 +1,3 @@
+FROM ai4i-rag:local
+COPY data/corpus /app/data/corpus
+COPY app /app

@@ -1,0 +1,15 @@
+services:
+  rag:
+    image: REPLACE_DOCKERHUB_USER/ai4i-rag:latest
+    ports:
+      - "9007:9007"
+    environment:
+      HF_HUB_OFFLINE: "1"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

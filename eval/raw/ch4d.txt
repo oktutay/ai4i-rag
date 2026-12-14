@@ -1,0 +1,14 @@
+s|212|INTERBUS làm việc theo nguyên tắc nào?|Thanh ghi dịch chuyển (shift register) với khung tổng hợp quay vòng qua từng trạm|CSMA/CD|Token Passing|Hỏi tuần tự từng trạm tớ riêng lẻ|A
+s|215|Trong thời gian không truyền dữ liệu sử dụng, trạm chủ INTERBUS lấp khoảng trống bằng thông báo trạng thái dài bao nhiêu bit?|5 bit|1 bit|16 bit|64 bit|A
+s|221|Chiều dài tổng cộng tối đa của cáp truyền AS-i khi không dùng bộ lặp là bao nhiêu?|100 mét|10 mét|1000 mét|500 mét|A
+s|221|Số trạm tớ tối đa trong một mạng AS-i là bao nhiêu?|31|32|64|124|A
+c|221|Mạng AS-i có tối đa 31 trạm tớ, mỗi trạm tớ ghép nối được tối đa 4 thiết bị. Một trạm chủ quản lý tối đa bao nhiêu thiết bị (kênh vào số)?|124|31|64|256|A
+c|221|Tốc độ truyền AS-i là 167 kbit/s. Thời gian bit tương ứng xấp xỉ bao nhiêu?|6 µs|60 µs|0,6 µs|167 µs|A
+s|221|AS-i qui định hai loại cáp nào?|Cáp tròn thông thường và cáp dẹt đặc biệt (dễ lắp đặt)|Cáp quang và cáp đồng trục|Cáp xoắn STP và UTP|Cáp tròn và cáp ngầm|A
+s|224|Phương pháp mã hóa bit APM của AS-i là sự kết hợp giữa hai phương pháp nào?|AFP (Alternate Flanks Pulse) và mã Manchester|NRZ và RZ|FSK và AFP|NRZ và Manchester|A
+s|227|Hai tổ chức ISP và WorldFIP ra đời vào năm 1993 nhằm mục đích gì?|Xây dựng một chuẩn bus trường thống nhất|Phát triển Ethernet công nghiệp|Chuẩn hóa mô hình OSI|Phát triển RS-485|A
+s|227|Fieldbus Foundation (FF) được thành lập vào thời điểm nào và dùng lớp vật lý theo chuẩn nào?|Cuối năm 1994, lớp vật lý theo IEC 1158-2|Năm 1983, lớp vật lý RS-232|Năm 2006, lớp vật lý IEEE 802.3|Năm 1981, lớp vật lý CAN|A
+s|227|Mạng H1 của Foundation Fieldbus có tốc độ truyền bao nhiêu?|31,25 kbit/s|1 Mbit/s|2,5 Mbit/s|100 Mbit/s|A
+s|227|Các phiên bản tốc độ cao hơn của Foundation Fieldbus được thay thế bằng gì?|High-Speed Ethernet (HSE)|PROFIBUS-DP|DeviceNet|AS-i|A
+t|227|Phạm vi ứng dụng tiêu biểu của mạng H1 là các ngành công nghiệp chế biến, tương tự PROFIBUS-PA.|D
+s|227|Trong Foundation Fieldbus, ngăn truyền thông (Communication Stack) tương ứng với những lớp nào của mô hình OSI, trong khi các lớp 3-6 không được thực hiện?|Lớp 2 và lớp 7|Lớp 1 và lớp 2|Lớp 3 và lớp 4|Lớp 5 và lớp 6|A

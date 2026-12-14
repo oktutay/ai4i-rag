@@ -1,0 +1,15 @@
+s|192|Khoảng giá trị của địa chỉ MAC (MAC-ID) trong DeviceNet là bao nhiêu?|0..63|1..255|0..255|1..65535|A
+s|192|DeviceNet sử dụng dạng khung nào của CAN và mã căn cước dài bao nhiêu bit?|Khung chuẩn (Standard Frames), mã căn cước 11 bit|Khung mở rộng, mã căn cước 29 bit|Khung chuẩn, mã căn cước 8 bit|Khung mở rộng, mã căn cước 11 bit|A
+s|197|Modbus là một giao thức do hãng nào phát triển?|Modicon|Siemens|Bosch|Allen-Bradley|A
+s|197|Theo mô hình ISO/OSI, Modbus thực chất là chuẩn giao thức và dịch vụ thuộc lớp nào?|Lớp ứng dụng|Lớp vật lý|Lớp liên kết dữ liệu|Lớp mạng|A
+s|197|Mạng Modbus chuẩn sử dụng giao diện nối tiếp nào ở các cổng của bộ điều khiển Modicon?|RS-232C|RS-422|CAN|Ethernet|A
+s|197|Trong mạng Modbus chuẩn, thiết bị nào được chủ động gửi yêu cầu?|Chỉ một thiết bị chủ|Mọi thiết bị tớ|Mọi thiết bị trong mạng|Chỉ modem|A
+s|200|Trong chế độ ASCII của Modbus, mỗi byte trong thông báo được gửi thành gì?|Hai ký tự ASCII 7 bit, mỗi ký tự biểu diễn một chữ số hex|Một ký tự 8 bit|Một ký tự 16 bit|Một chữ số thập phân|A
+s|200|Chế độ ASCII của Modbus cho phép khoảng thời gian trống tối đa bao nhiêu giữa hai ký tự mà không gây lỗi?|Một giây|Một micro giây|Một phút|Không cho phép khoảng trống nào|A
+s|200|Ưu điểm chính của chế độ RTU so với chế độ ASCII của Modbus là gì?|Hiệu suất cao hơn|Cho phép khoảng trống giữa các ký tự|Không cần kiểm lỗi|Dùng mã ASCII dễ đọc|A
+t|200|Trong chế độ RTU của Modbus, mỗi thông báo phải được truyền thành một dòng liên tục.|D
+c|200|Trong chế độ RTU của Modbus, nếu không dùng parity thì một ký tự khung gửi đi gồm 1 bit khởi đầu, 8 bit dữ liệu và 2 bit kết thúc. Tổng cộng bao nhiêu bit?|11 bit|10 bit|9 bit|12 bit|A
+s|205|Phương pháp kiểm lỗi nào được dùng trong chế độ ASCII của Modbus, và mã dài bao nhiêu bit?|LRC, 8 bit|CRC, 16 bit|Parity hai chiều, 7 bit|Nhồi bit, 5 bit|A
+s|205|Mã CRC của chế độ RTU trong Modbus dài bao nhiêu bit và byte nào được gửi đi trước?|16 bit, byte thấp gửi trước|8 bit, byte cao gửi trước|32 bit, byte cao gửi trước|16 bit, byte cao gửi trước|A
+t|205|Một thông báo Modbus gửi tới địa chỉ của một trạm không tồn tại cũng sẽ gây ra lỗi timeout.|D
+s|205|Chiều dài cáp dẫn tối đa của Modbus Plus mà không cần bộ lặp là bao nhiêu?|500 m|50 m|5 km|10 m|A

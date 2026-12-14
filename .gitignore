@@ -1,0 +1,13 @@
+*.pdf
+*.docx
+data/
+__pycache__/
+*.pyc
+.env
+kaggle/build/
+models/
+tools/
+.venv/
+*.log
+kaggle_access_token*
+*.zip

@@ -1,0 +1,13 @@
+s|119|Đôi dây xoắn (Twisted Pair) là phát minh của ai?|A. Graham Bell, năm 1881|Thomas Edison, năm 1879|Nikola Tesla, năm 1888|Samuel Morse, năm 1844|A
+s|119|Tác dụng thứ nhất của việc quấn xoắn hai sợi dây đồng là gì?|Trường điện từ của hai dây trung hòa lẫn nhau, giảm nhiễu xạ và xuyên âm|Tăng điện trở của dây|Tăng tốc độ truyền lên Gbit/s|Cho phép truyền quang|A
+s|119|Trong các hệ thống truyền thông công nghiệp, đôi dây xoắn thường được dùng đi kèm với chuẩn nào?|RS-485|RS-232|IEEE 802.3 10BASE5|ATM|A
+s|119|STP (Shielded Twisted Pair) khác UTP ở điểm nào?|STP có thêm lớp che chắn riêng cho từng đôi dây ngoài vỏ bọc chung của cả cáp|STP không có lớp che chắn nào|STP dùng sợi quang|STP chỉ có một sợi dây|A
+t|122|Hiện tượng xuyên âm ở cáp đồng trục không đáng kể so với ở cáp đôi dây xoắn.|D
+s|122|Tốc độ truyền tối đa cho phép của cáp đồng trục có thể tới bao nhiêu?|1-2 Gbit/s|10 kbit/s|1 Mbit/s|100 bit/s|A
+s|122|Trong truyền thông công nghiệp, cáp đồng trục chủ yếu được dùng ở các cấp nào, ví dụ ControlNet và Ethernet?|Các cấp trên (bus hệ thống, bus xí nghiệp)|Bus cảm biến/chấp hành|Chỉ cấp chấp hành|Không được dùng|A
+s|122|Cáp quang được sử dụng trong các lĩnh vực nào?|Tốc độ truyền rất cao, phạm vi truyền dẫn lớn hoặc môi trường chịu nhiễu mạnh|Chỉ nối cảm biến với bộ điều khiển trong phạm vi vài mét|Chỉ ở môi trường không có nhiễu|Chỉ ở truyền thông không dây|A
+s|125|Sợi thủy tinh đơn chế độ có đường kính lõi bên trong khoảng bao nhiêu?|9 µm|50 µm|125 µm|250 µm|A
+s|128|Vi mạch UART trong giao diện mạng thực hiện việc gì?|Chuyển đổi dữ liệu song song từ vi xử lý sang dãy bit nối tiếp|Tìm đường đi tối ưu|Mã hóa bảo mật|Định tuyến gói tin|A
+s|128|Nhược điểm của việc xử lý giao thức bằng vi xử lý thông dụng kết hợp UART là gì?|Tính năng thời gian xử lý truyền thông rất khó xác định và kiểm nghiệm chính xác|Không thể lưu phần mềm trong bộ nhớ|Không dùng được cho bus trường|Tốc độ luôn quá cao|A
+s|128|ASIC trong ngữ cảnh giao diện mạng là gì?|Vi mạch tích hợp chuyên dụng cho một loại bus (Application Specific Integrated Circuit)|Một loại cáp quang|Một loại giao thức truy nhập bus|Một chuẩn của ISO|A
+m|136|Những thiết bị nào sau đây là thiết bị trường tiêu biểu có xử lý thông tin và thậm chí điều khiển tại chỗ?|Thiết bị đo thông minh|Van điều khiển|Biến tần|Cáp đồng trục|ABC

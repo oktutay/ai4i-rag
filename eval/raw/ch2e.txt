@@ -1,0 +1,13 @@
+s|75|Trong phương pháp Token Passing, một trạm được quyền truy nhập bus và gửi thông tin khi nào?|Chỉ trong thời gian nó đang giữ token|Bất cứ lúc nào đường dẫn rỗi|Khi trạm chủ cho phép|Khi tới khe thời gian cố định của nó|A
+t|75|Token là một bức điện ngắn không mang dữ liệu, có cấu trúc đặc biệt để phân biệt với các bức điện mang thông tin nguồn.|D
+s|75|Phương pháp TDMA thích hợp cho các ứng dụng thời gian thực vì lý do nào?|Do tính chất tiền định của cách phân chia thời gian|Do các trạm truy nhập bus ngẫu nhiên|Do không cần đồng bộ|Do dùng được cả khi có xung đột|A
+s|77|CSMA/CD là phương pháp truy nhập bus nổi tiếng gắn với mạng nào?|Ethernet (IEEE 802.3)|PROFIBUS|CAN|AS-i|A
+s|77|Trong CSMA/CD, khi xảy ra xung đột thì mỗi trạm làm gì?|Hủy bỏ bức điện của mình, chờ một thời gian ngẫu nhiên rồi thử gửi lại|Tiếp tục phát cho hết bức điện|Chuyển quyền cho trạm chủ|Gửi lại ngay lập tức|A
+s|77|Chữ cái D trong CSMA/CD là viết tắt của gì?|Collision Detection (phát hiện xung đột)|Collision Avoidance (tránh xung đột)|Data|Distributed|A
+s|78|Thời gian chờ ngẫu nhiên sau xung đột trong CSMA/CD thông thường là bội số của đại lượng nào?|Hai lần thời gian lan truyền tín hiệu Ts|Chu kỳ bit TB|Độ dài bức điện|Số trạm trong mạng|A
+t|78|Ưu điểm của CSMA/CD là việc ghép thêm hay bỏ đi một trạm trong mạng không ảnh hưởng tới hoạt động của hệ thống.|D
+s|80|Trong CSMA/CA, khi hai bức điện khác nhau ở một bit nào đó thì điều gì xảy ra?|Trạm có mức tín hiệu bị lấn át phát hiện xung đột và ngừng phát, trạm kia tiếp tục phát|Cả hai trạm cùng hủy bức điện|Cả hai trạm cùng tiếp tục phát|Trạm chủ quyết định trạm nào được phát|A
+s|80|Điều kiện ràng buộc để thực hiện CSMA/CA về thời gian bit TB và thời gian lan truyền tín hiệu Ts là gì?|TB phải lớn hơn hai lần Ts|TB phải nhỏ hơn Ts|TB bằng Ts|TB phải nhỏ hơn một nửa Ts|A
+m|82|Các phương pháp bảo toàn dữ liệu thông dụng gồm những phương pháp nào?|Parity bit một chiều và hai chiều|CRC (Cyclic Redundancy Check)|Nhồi bit (Bit stuffing)|Token Passing|ABC
+s|82|Nhiệm vụ bảo toàn dữ liệu thuộc lớp nào của mô hình OSI?|Lớp 2 (lớp liên kết dữ liệu)|Lớp 1 (lớp vật lý)|Lớp 3 (lớp mạng)|Lớp 7 (lớp ứng dụng)|A
+s|82|Tỉ lệ bit lỗi xấu nhất bằng bao nhiêu?|0,5|1|0|0,1|A

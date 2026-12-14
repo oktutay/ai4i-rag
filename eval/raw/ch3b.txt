@@ -1,0 +1,9 @@
+s|139|Hình thức phần mềm giao thức được nạp lên bộ nhớ RAM trước khi đi vào hoạt động, phổ biến trong các card giao diện cho PC, còn được gọi là gì?|Bootloading (downloading)|Firmware cứng trong ASIC|Phần mềm thư viện|Công nghệ đối tượng thành phần|A
+s|139|Điểm khác cơ bản giữa phần mềm giao thức trong hệ điều hành và firmware là gì?|Phần mềm trong hệ điều hành do CPU của máy chủ thực hiện, firmware do vi xử lý của phần cứng giao diện mạng thực hiện|Firmware do CPU máy chủ thực hiện|Cả hai đều do ASIC thực hiện|Phần mềm hệ điều hành luôn thực hiện toàn bộ các lớp giao thức|A
+s|141|OPC là một chuẩn công nghiệp dựa trên mô hình nào?|DCOM (Distributed Component Object Model) của Microsoft|CORBA của OMG|HDLC|ASN.1|A
+m|141|Những thiết bị nào sau đây được dùng làm thiết bị liên kết mạng để truyền dòng dữ liệu giữa hai phần mạng?|Bộ lặp (repeater)|Cầu nối (bridge)|Router|Gateway|ABCD
+s|144|Router liên kết hai mạng với nhau trên cơ sở lớp nào của mô hình OSI?|Lớp 3|Lớp 1|Lớp 2|Lớp 7|A
+t|144|Hai mạng được router liên kết có thể khác nhau ở lớp 1 và 2 nhưng bắt buộc phải giống nhau ở lớp 3.|D
+s|144|Nếu một router ghép nối n mạng thì bản thân nó có bao nhiêu địa chỉ?|n địa chỉ|1 địa chỉ|2 địa chỉ|n² địa chỉ|A
+t|144|Đối với bus trường, lớp 3 hầu như không có ý nghĩa nên router chỉ có vai trò quan trọng trong các hệ thống mạng cao cấp như LAN hoặc WAN.|D
+s|146|Bộ nối (connector) là linh kiện làm nhiệm vụ gì?|Liên kết giữa cáp truyền với phần cứng giao diện mạng của một thiết bị tham gia|Khuếch đại tín hiệu|Tìm đường đi tối ưu|Phân chia thời gian truy nhập bus|A
