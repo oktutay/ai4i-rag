@@ -11,6 +11,11 @@ Mục tiêu và kế hoạch: PLAN.md. Hạn nộp 16/12, thi 18/12.
 - Ảnh chụp câu hỏi (ảnh dựng, `eval/test_screenshots.py`, 110 câu, GPU): 100/110 sau khi sửa tách câu đúng/sai không chữ cái (chạy lại riêng 2 ảnh lỗi). Có nhãn loại câu 64/66, không nhãn 36/44. Trung vị 8,9 s, lâu nhất 32 s. Câu nhiều đáp án không nhãn dễ bị coi là một đáp án: bấm chọn loại câu.
 - Câu 2 trong bộ mẫu: sách trang 6 xác nhận đáp án A, B, C; máy trả A, B.
 
+## Nộp bài (form BTC, 14/12)
+- Repo công khai: https://github.com/oktutay/ai4i-rag. Slide: report/Slide.pdf, báo cáo: report/BaoCao.pdf (dựng lại bằng `python report/make_pdfs.py`, rồi `git add -f`).
+- Image đã tách mỗi model một lớp (lớn nhất 9,34 GB), 15,1 GB khi nén, chạy offline ra đáp án câu mẫu như cũ. Build lại đầy đủ làm đĩa lên 100%: chạy `docker builder prune -af` ngay sau đó.
+- Slide và báo cáo chưa có tên đội.
+
 ## CHƯA làm
 - docker login, gắn tag và push image; sửa REPLACE_DOCKERHUB_USER trong docker-compose.yml.
 - Hỏi BTC (PLAN.md mục 9).

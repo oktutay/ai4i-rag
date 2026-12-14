@@ -9,7 +9,10 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY models /models
+# one layer per model: registries reject or stall on layers above 10 GB
+COPY models/qwen /models/qwen
+COPY models/embedding /models/embedding
+COPY models/reranker /models/reranker
 COPY data/corpus /app/data/corpus
 COPY app /app
 
